@@ -1,0 +1,30 @@
+{
+  "description": "Generic marketing performance benchmarks generated from synthetic training data.",
+  "model_type": "DecisionTreeRegressor trained locally; simplified browser version uses objective benchmarks.",
+  "objective_benchmarks": {
+    "awareness": {
+      "avg_cpm": 11.5,
+      "avg_ctr": 0.45,
+      "avg_cvr": 0.6,
+      "avg_roas": 1.15,
+      "avg_dpvr": 0.85,
+      "avg_cpc": 2.56
+    },
+    "consideration": {
+      "avg_cpm": 16.5,
+      "avg_ctr": 1.5,
+      "avg_cvr": 1.5,
+      "avg_roas": 1.9,
+      "avg_dpvr": 3.0,
+      "avg_cpc": 1.1
+    },
+    "conversion": {
+      "avg_cpm": 23.5,
+      "avg_ctr": 2.5,
+      "avg_cvr": 4.2,
+      "avg_roas": 3.6,
+      "avg_dpvr": 5.5,
+      "avg_cpc": 0.94
+    }
+  }
+}

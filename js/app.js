@@ -1,0 +1,1 @@
+console.log("Danilo Duarte Marketing Analytics Portfolio loaded successfully.");

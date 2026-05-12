@@ -1,0 +1,42 @@
+{
+  "description": "Generic marketing performance benchmarks generated from synthetic training data.",
+  "model_type": "DecisionTreeRegressor trained locally; simplified browser version uses objective benchmarks.",
+  "objective_benchmarks": {
+    "awareness": {
+      "avg_cpm": 11.69,
+      "avg_ctr": 0.448,
+      "avg_cvr": 0.615,
+      "avg_roas": 1.13,
+      "avg_dpvr": 0.862,
+      "avg_cpc": 3.43
+    },
+    "consideration": {
+      "avg_cpm": 16.27,
+      "avg_ctr": 1.497,
+      "avg_cvr": 1.479,
+      "avg_roas": 1.86,
+      "avg_dpvr": 3.086,
+      "avg_cpc": 1.33
+    },
+    "conversion": {
+      "avg_cpm": 23.05,
+      "avg_ctr": 2.529,
+      "avg_cvr": 4.352,
+      "avg_roas": 3.64,
+      "avg_dpvr": 5.694,
+      "avg_cpc": 1.04
+    }
+  },
+  "objective_map": {
+    "awareness": 0,
+    "consideration": 1,
+    "conversion": 2
+  },
+  "platform_map": {
+    "Google Ads": 0,
+    "Meta Ads": 1,
+    "Amazon DSP": 2,
+    "TikTok": 3,
+    "The Trade Desk": 4
+  }
+}
